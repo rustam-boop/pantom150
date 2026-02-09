@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Пантомима: Библейские Персонажи</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="hero">
+        <div class="hero-badge">Pantomime</div>
+        <h1>Игра Пантомимы</h1>
+        <p>
+          Нажми кнопку, получи персонажа и покажи его без слов. Имя
+          отображается на русском и китайском.
+        </p>
+      </header>
+
+      <section class="card" aria-live="polite">
+        <div class="card-label">Текущая роль</div>
+        <div class="name">
+          <div id="ru" class="name-ru">Нажмите кнопку</div>
+          <div id="zh" class="name-zh">点击按钮</div>
+          <div id="py" class="name-py">Diǎnjī ànniǔ</div>
+        </div>
+        <div id="meta" class="meta">Готовы?</div>
+      </section>
+
+      <section class="controls">
+        <button id="pick" class="btn-primary">Выбрать персонажа</button>
+        <button id="toggle" class="btn-ghost">Скрыть перевод</button>
+      </section>
+
+      <footer class="footer">
+        Случайный выбор из полного списка. Можно играть на телефоне и ПК.
+      </footer>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>
